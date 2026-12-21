@@ -352,7 +352,6 @@ elif page == "Predictive Analytics":
 
         st.line_chart(hourly_error)
 
-    st.success("Predictive Analytics loaded successfully!")
 
 
 # ==========================================
@@ -448,7 +447,6 @@ elif page == "Prescriptive Analytics":
                 row["Expected_Business_Benefit"]
             )
 
-    st.success("Prescriptive Analytics loaded successfully!")
 
 # ==========================================
 # FOOTER
