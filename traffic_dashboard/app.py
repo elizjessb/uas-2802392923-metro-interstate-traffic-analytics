@@ -307,7 +307,7 @@ elif page == "Predictive Analytics":
     # Feature importance
     st.subheader("4. Random Forest Feature Importance")
 
-    if os.path.exists("random_forest_feature_importance.csv"):
+    if (APP_DIR / "random_forest_feature_importance.csv").exists():
 
         importance = pd.read_csv(APP_DIR / "random_forest_feature_importance.csv")
 
