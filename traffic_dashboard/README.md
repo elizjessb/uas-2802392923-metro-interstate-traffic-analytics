@@ -1,2 +1,2 @@
 # Traffic Analytics Dashboard
-# This folder contains the Streamlit dashboard and its supporting datasets.
+This folder contains the Streamlit dashboard and its supporting datasets.
