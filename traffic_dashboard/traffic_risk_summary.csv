@@ -1,0 +1,4 @@
+Traffic_Risk,Average_Predicted_Traffic,Average_Actual_Traffic,Average_Prediction_Error,Observation_Count
+High,5107.49,5075.02,348.41,3764
+Low,808.58,778.05,122.71,2341
+Medium,2983.07,2951.89,315.91,2010

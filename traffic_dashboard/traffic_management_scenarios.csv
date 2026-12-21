@@ -1,0 +1,4 @@
+Scenario,Traffic_Level,Threshold,Recommended_Action,Operational_Priority
+Normal Conditions,Low,"Below 2,000",Normal Traffic Monitoring,Low
+Moderate Conditions,Medium,"2,000 - 4,000",Increase Traffic Monitoring,Medium
+High Traffic Conditions,High,"Above 4,000",Prioritize Traffic Management,High
