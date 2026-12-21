@@ -219,9 +219,7 @@ elif page == "Predictive Analytics":
     # Load prediction results
     predictions = pd.read_csv(APP_DIR / "final_traffic_predictions.csv")
 
-    comparison = pd.read_csv(
-        "model_performance_comparison.csv"
-    )
+    comparison = pd.read_csv(APP_DIR / "model_performance_comparison.csv")
 
     # Model performance
     st.subheader("1. Model Performance Comparison")
@@ -311,9 +309,7 @@ elif page == "Predictive Analytics":
 
     if os.path.exists("random_forest_feature_importance.csv"):
 
-        importance = pd.read_csv(
-            "random_forest_feature_importance.csv"
-        )
+        importance = pd.read_csv(APP_DIR / "random_forest_feature_importance.csv")
 
         importance = importance.sort_values(
             importance.columns[-1],
@@ -408,9 +404,7 @@ elif page == "Prescriptive Analytics":
     # 4. Traffic management scenarios
     st.subheader("4. Traffic Management Scenarios")
 
-    scenarios = pd.read_csv(
-        "traffic_management_scenarios.csv"
-    )
+    scenarios = pd.read_csv(APP_DIR / "traffic_management_scenarios.csv")
 
     st.dataframe(
         scenarios,
@@ -436,9 +430,7 @@ elif page == "Prescriptive Analytics":
     # 6. Business recommendations
     st.subheader("6. Business Recommendations")
 
-    recommendations = pd.read_csv(
-        "final_business_recommendations.csv"
-    )
+    recommendations = pd.read_csv(APP_DIR / "final_business_recommendations.csv")
 
     for _, row in recommendations.iterrows():
 
